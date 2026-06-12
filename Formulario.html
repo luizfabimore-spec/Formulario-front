@@ -1,0 +1,16 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+<meta charset="UTF-8">
+<title>Formulário</title>
+</head>
+<body>
+<form onsubmit="alert('Nome: '+nome.value+'\nEmail: '+email.value+'\nTel: '+tel.value+'\nCPF: '+cpf.value);event.preventDefault()">
+  Nome: <input id="nome" required><br><br>
+  Email: <input type="email" id="email" required><br><br>
+  Telefone: <input type="tel" id="tel" required><br><br>
+  CPF: <input id="cpf" maxlength="14" required><br><br>
+  <button type="submit">Enviar</button>
+</form>
+</body>
+</html>
